@@ -244,3 +244,4 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-11-29T17:32:14+00:00,2026-11-29,16000026,BIBI,buffie,Star buffie,False,True,live
 2026-11-29T17:32:14+00:00,2026-11-29,16000039,COLETTE,power,Power 10 → 11,10,11,live
 2026-11-29T17:32:14+00:00,2026-11-29,16000039,COLETTE,star_power,PUSH IT,0,1,live
+2026-11-29T23:51:11+00:00,2026-11-29,16000039,COLETTE,hypercharge,TEEN SPIRIT,0,1,live

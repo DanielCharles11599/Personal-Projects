@@ -241,3 +241,6 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-11-27T20:55:53+00:00,2026-11-27,16000003,BROCK,gadget,ROCKET FUEL,1,2,live
 2026-11-28T15:17:16+00:00,2026-11-28,16000082,BERRY,buffie,Star buffie,False,True,live
 2026-11-28T15:17:16+00:00,2026-11-28,16000057,JANET,unlock,Brawler unlocked,,,live
+2026-11-29T17:32:14+00:00,2026-11-29,16000026,BIBI,buffie,Star buffie,False,True,live
+2026-11-29T17:32:14+00:00,2026-11-29,16000039,COLETTE,power,Power 10 → 11,10,11,live
+2026-11-29T17:32:14+00:00,2026-11-29,16000039,COLETTE,star_power,PUSH IT,0,1,live

@@ -261,3 +261,5 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-04T09:34:00+00:00,2026-12-04,16000026,BIBI,hypercharge,OUT OF BOUNDS,0,1,live
 2026-12-04T09:34:00+00:00,2026-12-04,16000063,CHESTER,hypercharge,"CRUNCHY, CHEWY, GOOEY",0,1,live
 2026-12-04T09:34:00+00:00,2026-12-04,16000004,RICO,gadget,MULTIBALL,1,2,live
+2026-12-04T20:32:58+00:00,2026-12-04,16000035,GALE,buffie,Hyper buffie,False,True,live
+2026-12-04T20:32:58+00:00,2026-12-04,16000031,MR. P,buffie,Hyper buffie,False,True,live

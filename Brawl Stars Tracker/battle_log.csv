@@ -2413,3 +2413,18 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261204T134430.000Z,soloShowdown,Truth,SURGE,,1,13,False
 20261204T134245.000Z,soloShowdown,Truth,SURGE,,3,8,False
 20261204T134234.000Z,soloShowdown,Truth,SURGE,,6,1,False
+20261205T113744.000Z,siege,Brawl Clutch,THUNDER FROGS,victory,,11,True
+20261205T113524.000Z,siege,Brawl Clutch,THUNDER FROGS,victory,,10,False
+20261205T112935.000Z,siege,Brawl Clutch,CHUCK,defeat,,-2,False
+20261205T112656.000Z,siege,Brawl Clutch,CHESTER,defeat,,-6,False
+20261205T111810.000Z,heist,On the Lookout,EDGAR,victory,,10,True
+20261205T111556.000Z,heist,On the Lookout,EDGAR,defeat,,-5,False
+20261205T111222.000Z,heist,On the Lookout,EDGAR,victory,,10,True
+20261205T111045.000Z,heist,On the Lookout,EDGAR,defeat,,-5,False
+20261205T110908.000Z,heist,On the Lookout,EDGAR,victory,,10,True
+20261205T110713.000Z,siege,Brawl Clutch,EDGAR,defeat,,-5,False
+20261205T110505.000Z,siege,Brawl Clutch,EDGAR,victory,,12,False
+20261205T094912.000Z,siege,Brawl Clutch,EDGAR,victory,,11,True
+20261205T094517.000Z,brawlBall,Raging Ocean,SANDY,victory,,11,False
+20261205T094325.000Z,brawlBall,Raging Ocean,SANDY,victory,,10,False
+20261205T094140.000Z,brawlBall,Raging Ocean,SANDY,defeat,,-1,False

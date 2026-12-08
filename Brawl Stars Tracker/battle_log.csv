@@ -2484,3 +2484,28 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261206T140628.000Z,siege,Brawlidays Miracle,R-T,victory,,13,False
 20261206T140437.000Z,siege,Brawlidays Miracle,CORDELIUS,defeat,,-3,False
 20261207T082118.000Z,brawlBall,Match 1123581321,BIBI,defeat,,-5,False
+20261207T190513.000Z,heist,Bridge Too Far,GRIFF,victory,,,False
+20261207T190242.000Z,heist,Bridge Too Far,GRIFF,victory,,,False
+20261207T190107.000Z,heist,Bridge Too Far,GRIFF,defeat,,,False
+20261207T185732.000Z,knockout,New Horizons,LOU,defeat,,,False
+20261207T185519.000Z,knockout,New Horizons,LOU,defeat,,,False
+20261207T185032.000Z,siege,Search & Destroy,EDGAR,defeat,,-5,False
+20261207T184731.000Z,siege,Search & Destroy,ALLI,defeat,,-5,False
+20261207T184520.000Z,siege,Search & Destroy,CHESTER,victory,,10,False
+20261207T184309.000Z,siege,Search & Destroy,CHESTER,defeat,,-7,False
+20261207T180842.000Z,hotZone,Open Business,COLETTE,defeat,,,False
+20261207T180624.000Z,hotZone,Open Business,COLETTE,defeat,,,False
+20261207T180434.000Z,hotZone,Open Business,COLETTE,victory,,,False
+20261207T175855.000Z,duoShowdown,Lilypond Grove,GALE,,2,6,False
+20261207T175613.000Z,duoShowdown,Lilypond Grove,GALE,,4,-5,False
+20261207T175354.000Z,duoShowdown,Lilypond Grove,GALE,,1,14,False
+20261207T175255.000Z,duoShowdown,Lilypond Grove,CHESTER,,4,-4,False
+20261207T175051.000Z,duoShowdown,Lilypond Grove,CHESTER,,5,-7,False
+20261207T175019.000Z,duoShowdown,Lilypond Grove,CHESTER,,5,-7,False
+20261207T174645.000Z,siege,Search & Destroy,CHESTER,victory,,13,False
+20261207T174353.000Z,siege,Search & Destroy,CHESTER,victory,,12,False
+20261207T174102.000Z,siege,Search & Destroy,CHESTER,victory,,11,True
+20261207T173856.000Z,siege,Search & Destroy,CHESTER,victory,,10,False
+20261207T173458.000Z,siege,Search & Destroy,CHESTER,defeat,,-7,False
+20261207T173228.000Z,siege,Search & Destroy,CHESTER,victory,,12,False
+20261207T134542.000Z,soloShowdown,Lilypond Grove,CHESTER,,1,14,False

@@ -266,3 +266,4 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-05T11:39:46+00:00,2026-12-05,16000111,THUNDER FROGS,unlock,Brawler unlocked,,,live
 2026-12-06T11:36:53+00:00,2026-12-06,16000091,LUMI,power,Power 9 → 10,9,10,live
 2026-12-06T11:36:53+00:00,2026-12-06,16000031,MR. P,hypercharge,SUPER PORTERS! ASSEMBLE!,0,1,live
+2026-12-08T17:56:06+00:00,2026-12-08,16000091,LUMI,power,Power 10 → 11,10,11,live

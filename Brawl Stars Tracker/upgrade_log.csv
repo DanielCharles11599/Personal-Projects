@@ -274,3 +274,5 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-13T05:52:38+00:00,2026-12-13,16000014,BO,buffie,Star buffie,False,True,live
 2026-12-13T05:52:38+00:00,2026-12-13,16000038,SURGE,gadget,POWER SURGE,0,1,live
 2026-12-13T05:52:38+00:00,2026-12-13,16000038,SURGE,power,Power 6 → 7,6,7,live
+2026-12-13T21:08:50+00:00,2026-12-13,16000054,FANG,unlock,Brawler unlocked,,,live
+2026-12-13T21:08:50+00:00,2026-12-13,16000102,SIRIUS,hypercharge,UNLIMITED POWER!,0,1,live

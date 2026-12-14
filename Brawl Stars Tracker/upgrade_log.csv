@@ -276,3 +276,5 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-13T05:52:38+00:00,2026-12-13,16000038,SURGE,power,Power 6 → 7,6,7,live
 2026-12-13T21:08:50+00:00,2026-12-13,16000054,FANG,unlock,Brawler unlocked,,,live
 2026-12-13T21:08:50+00:00,2026-12-13,16000102,SIRIUS,hypercharge,UNLIMITED POWER!,0,1,live
+2026-12-14T13:21:05+00:00,2026-12-14,16000101,GLOWY,star_power,PARASITISM,1,2,live
+2026-12-14T13:21:05+00:00,2026-12-14,16000038,SURGE,power,Power 7 → 8,7,8,live

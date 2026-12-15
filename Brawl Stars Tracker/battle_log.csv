@@ -2656,3 +2656,28 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261214T092814.000Z,soloShowdown,Acid Lakes,SANDY,,2,12,False
 20261214T092609.000Z,soloShowdown,Acid Lakes,SANDY,,2,11,False
 20261214T092351.000Z,soloShowdown,Acid Lakes,SANDY,,1,13,False
+20261215T095455.000Z,bounty,Dry Season,GRIFF,victory,,,False
+20261215T095159.000Z,gemGrab,Hard Rock Mine,GRIFF,defeat,,,False
+20261215T094858.000Z,hotZone,Dueling Beetles,GRIFF,defeat,,,False
+20261215T094541.000Z,bounty,Hideout,GRIFF,victory,,,False
+20261215T093943.000Z,heist,Hot Potato,GALE,defeat,,,False
+20261215T093616.000Z,gemGrab,Gem Fort,GRIFF,defeat,,,False
+20261215T093344.000Z,heist,Bridge Too Far,8-BIT,defeat,,,False
+20261215T092909.000Z,knockout,Out in the Open,MR. P,victory,,,True
+20261215T084747.000Z,soloShowdown,Gated Community,FANG,,9,-2,False
+20261215T084635.000Z,soloShowdown,Gated Community,FANG,,4,5,False
+20261215T084536.000Z,soloShowdown,Gated Community,FANG,,6,2,False
+20261215T084449.000Z,soloShowdown,Gated Community,FANG,,7,1,False
+20261215T084252.000Z,soloShowdown,Gated Community,FANG,,4,15,False
+20261215T084035.000Z,bounty,Hideout,MR. P,defeat,,,False
+20261215T083519.000Z,hotZone,Mirror Point,FINX,victory,,10,True
+20261215T083225.000Z,hotZone,Mirror Point,FINX,defeat,,-6,False
+20261215T082933.000Z,hotZone,,FINX,victory,,,True
+20261215T003043.000Z,duoShowdown,Gated Community,BERRY,,2,6,False
+20261215T002910.000Z,duoShowdown,Gated Community,BERRY,,1,11,False
+20261215T002651.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,2,15,False
+20261215T002441.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,1,21,False
+20261215T002234.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,1,20,False
+20261215T001858.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,1,19,False
+20261215T001734.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,3,1,False
+20261215T001556.000Z,duoShowdown,Gated Community,LARRY & LAWRIE,,2,12,False

@@ -290,3 +290,4 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-18T09:18:46+00:00,2026-12-18,16000038,SURGE,star_power,SERVE ICE COLD,0,1,live
 2026-12-18T17:32:40+00:00,2026-12-18,16000004,RICO,buffie,Hyper buffie,False,True,live
 2026-12-18T17:32:40+00:00,2026-12-18,16000005,SPIKE,buffie,Gadget buffie,False,True,live
+2026-12-19T11:43:40+00:00,2026-12-19,16000028,SANDY,hypercharge,SWIFT WINDS,0,1,live

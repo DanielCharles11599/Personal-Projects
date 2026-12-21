@@ -2,7 +2,7 @@
   "total_brawlers": 111,
   "total_gadgets": 222,
   "total_star_powers": 222,
-  "total_hypercharges": 109,
+  "total_hypercharges": 111,
   "hypercharge_data_available": true,
   "unused_item_fields": [
     "gears"
@@ -3064,7 +3064,7 @@
       "name": "REY",
       "gadgets": 2,
       "starPowers": 2,
-      "hyperCharges": 0,
+      "hyperCharges": 1,
       "gadgetNames": [
         "QUEEN'S GAMBIT",
         "REY LOPEZ"
@@ -3073,7 +3073,9 @@
         "CLOCK MANAGEMENT",
         "EN PASSANT"
       ],
-      "hyperChargeNames": [],
+      "hyperChargeNames": [
+        "WINNING POSITION"
+      ],
       "gadgetIds": [
         23001507,
         23001508
@@ -3082,13 +3084,15 @@
         23001505,
         23001506
       ],
-      "hyperChargeIds": []
+      "hyperChargeIds": [
+        23001526
+      ]
     },
     "16000113": {
       "name": "RUBY",
       "gadgets": 2,
       "starPowers": 2,
-      "hyperCharges": 0,
+      "hyperCharges": 1,
       "gadgetNames": [
         "SHUFFLE AND CUT",
         "STACK THE DECK"
@@ -3097,7 +3101,9 @@
         "LUCKY NUMBER",
         "DOUBLE OR NOTHING"
       ],
-      "hyperChargeNames": [],
+      "hyperChargeNames": [
+        "ALL IN!"
+      ],
       "gadgetIds": [
         23001515,
         23001516
@@ -3106,7 +3112,9 @@
         23001513,
         23001514
       ],
-      "hyperChargeIds": []
+      "hyperChargeIds": [
+        23001517
+      ]
     }
   }
 }

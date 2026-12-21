@@ -292,3 +292,8 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-18T17:32:40+00:00,2026-12-18,16000005,SPIKE,buffie,Gadget buffie,False,True,live
 2026-12-19T11:43:40+00:00,2026-12-19,16000028,SANDY,hypercharge,SWIFT WINDS,0,1,live
 2026-12-20T11:51:03+00:00,2026-12-20,16000038,SURGE,power,Power 9 → 10,9,10,live
+2026-12-21T14:42:01+00:00,2026-12-21,16000040,AMBER,power,Power 10 → 11,10,11,live
+2026-12-21T14:42:01+00:00,2026-12-21,16000044,RUFFS,prestige,Prestige 0 → 1,0,1,live
+2026-12-21T14:42:01+00:00,2026-12-21,16000038,SURGE,power,Power 10 → 11,10,11,live
+2026-12-21T14:42:01+00:00,2026-12-21,16000038,SURGE,prestige,Prestige 0 → 1,0,1,live
+2026-12-21T14:42:01+00:00,2026-12-21,16000110,VINCE,power,Power 7 → 8,7,8,live

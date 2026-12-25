@@ -300,3 +300,5 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-22T22:51:41+00:00,2026-12-22,16000038,SURGE,star_power,TO THE MAX!,1,2,live
 2026-12-25T01:10:41+00:00,2026-12-25,16000110,VINCE,power,Power 8 → 9,8,9,live
 2026-12-25T01:10:41+00:00,2026-12-25,16000110,VINCE,star_power,BUG BANDAGE,0,1,live
+2026-12-25T10:02:42+00:00,2026-12-25,16000111,THUNDER FROGS,hypercharge,TRIPLE THE TRICKS,0,1,live
+2026-12-25T10:02:42+00:00,2026-12-25,16000110,VINCE,power,Power 9 → 10,9,10,live

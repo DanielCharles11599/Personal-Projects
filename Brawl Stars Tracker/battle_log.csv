@@ -2923,3 +2923,7 @@ battle_time,mode,map,brawler_used,outcome,rank,trophy_change,was_star_player
 20261226T052327.000Z,duoShowdown,Rice Field,GRAY,,4,-3,False
 20261226T052148.000Z,duoShowdown,Rice Field,GRAY,,4,-3,False
 20261226T051958.000Z,duoShowdown,Rice Field,GRAY,,1,12,False
+20261226T171156.000Z,knockout,New Horizons,MICO,defeat,,-2,False
+20261226T154255.000Z,gemGrab,Crystal Arcade,GIGI,victory,,10,False
+20261226T121220.000Z,brawlBall,Pinhole Punt,HANK,victory,,11,False
+20261226T121051.000Z,brawlBall,Pinhole Punt,GRAY,defeat,,-3,False

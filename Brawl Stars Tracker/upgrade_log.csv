@@ -305,3 +305,4 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-26T21:34:35+00:00,2026-12-26,16000047,SQUEAK,unlock,Brawler unlocked,,,live
 2026-12-27T12:53:58+00:00,2026-12-27,16000032,MAX,buffie,Hyper buffie,False,True,live
 2026-12-27T12:53:58+00:00,2026-12-27,16000110,VINCE,power,Power 10 → 11,10,11,live
+2026-12-28T22:11:15+00:00,2026-12-28,16000052,MEG,unlock,Brawler unlocked,,,live

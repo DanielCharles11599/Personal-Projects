@@ -306,3 +306,6 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-27T12:53:58+00:00,2026-12-27,16000032,MAX,buffie,Hyper buffie,False,True,live
 2026-12-27T12:53:58+00:00,2026-12-27,16000110,VINCE,power,Power 10 → 11,10,11,live
 2026-12-28T22:11:15+00:00,2026-12-28,16000052,MEG,unlock,Brawler unlocked,,,live
+2026-12-29T17:01:24+00:00,2026-12-29,16000000,SHELLY,gadget,CLAY PIGEONS,1,2,live
+2026-12-29T17:01:24+00:00,2026-12-29,16000038,SURGE,gadget,POWER SHIELD,1,2,live
+2026-12-29T17:01:24+00:00,2026-12-29,16000067,WILLOW,unlock,Brawler unlocked,,,live

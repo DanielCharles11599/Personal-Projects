@@ -311,3 +311,4 @@ detected_at,date,brawler_id,brawler_name,type,detail,from_value,to_value,source
 2026-12-29T17:01:24+00:00,2026-12-29,16000067,WILLOW,unlock,Brawler unlocked,,,live
 2026-12-30T21:08:21+00:00,2026-12-30,16000043,EDGAR,power,Power 9 → 10,9,10,live
 2026-12-31T14:08:31+00:00,2026-12-31,16000083,CLANCY,unlock,Brawler unlocked,,,live
+2027-01-01T17:12:43+00:00,2027-01-01,16000043,EDGAR,power,Power 10 → 11,10,11,live
